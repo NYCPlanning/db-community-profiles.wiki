@@ -1,7 +1,7 @@
 ### General
 - [home](https://github.com/NYCPlanning/db-community-profiles/wiki)
 - [Data Dictionary](https://github.com/NYCPlanning/db-community-profiles/wiki/Data-Dictionary)
-### Data Sources
+### Data Categories
 - [Build Environment](https://github.com/NYCPlanning/db-community-profiles/wiki/Built-Environment)
 - [Indicator](https://github.com/NYCPlanning/db-community-profiles/wiki/census-Indicators)
 - [Floodplain](https://github.com/NYCPlanning/db-community-profiles/wiki/Floodplain)
